@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "method": "second feature reconstruction and held-out prediction pass from saved model files; no second training fit",
+  "input_hashes_match": true,
+  "evaluator_current_sha256": "d2e01094df94038434dd45e17c3a47bfcecfc5d906ab18ace999bfd1c54d6ada",
+  "verification_script_sha256": "dec5a99af471c853e9b1006d970a0b6f268046e602a1977ff80b2b6d6d67406d",
+  "repeated_predictions": {
+    "weekly": {
+      "saved_artifact_diagnostic": {
+        "test_rows": 125840,
+        "models_and_baselines_verified": 7,
+        "maximum_metric_absolute_delta": 0.0
+      },
+      "corrected_calendar": {
+        "test_rows": 595712,
+        "models_and_baselines_verified": 7,
+        "maximum_metric_absolute_delta": 1.7763568394002505e-15
+      }
+    },
+    "monthly": {
+      "saved_artifact_diagnostic": {
+        "test_rows": 62958,
+        "models_and_baselines_verified": 7,
+        "maximum_metric_absolute_delta": 3.552713678800501e-15
+      },
+      "corrected_calendar": {
+        "test_rows": 137472,
+        "models_and_baselines_verified": 7,
+        "maximum_metric_absolute_delta": 7.105427357601002e-15
+      }
+    }
+  },
+  "csv_validation": {
+    "prediction_rows": 6453874,
+    "test_model_groups_recomputed": 28,
+    "unique_keys": true,
+    "same_samples_within_each_comparison": true,
+    "metrics_recomputed_from_saved_csv": true
+  }
+}

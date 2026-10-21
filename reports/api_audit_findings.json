@@ -1,0 +1,22 @@
+{
+  "weekly": {
+    "product_column_detection": "ProductID",
+    "date_column_detection": null
+  },
+  "monthly": {
+    "product_column_detection": "ProductID",
+    "date_column_detection": "Month_Start"
+  },
+  "api_log_target_effective": true,
+  "health_endpoint_literal_response": {
+    "weekly_R2": 0.982,
+    "monthly_R2": 0.975,
+    "weekly_MAPE": 0.72,
+    "monthly_MAPE": 0.86,
+    "status": "Excellent"
+  },
+  "raw_quantity_5_after_expm1": 147.4131591025766,
+  "raw_quantity_14_expm1_exceeds_fallback_threshold": true,
+  "alternate_xgboost_artifact_exists": false,
+  "probe_method": "Imported actual app.main helpers without starting server; no API or model state changed."
+}

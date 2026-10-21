@@ -1,0 +1,136 @@
+{
+  "weekly": {
+    "saved_artifact_diagnostic": {
+      "samples": 125840,
+      "positive_class": "Quantity > 0",
+      "train_classes": [
+        1
+      ],
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "macro_F1": 0.5,
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          125840
+        ]
+      ],
+      "negative_support": 0,
+      "positive_support": 125840,
+      "positive_prevalence": 1.0,
+      "majority_baseline_accuracy": 1.0,
+      "zero_division_policy": "undefined precision/recall/F1 set to 0",
+      "valid_two_class_evaluation": false
+    },
+    "corrected_calendar": {
+      "samples": 595712,
+      "positive_class": "Quantity > 0",
+      "train_classes": [
+        0,
+        1
+      ],
+      "accuracy": 0.9048634239363988,
+      "precision": 0.9869884811445631,
+      "recall": 0.5569771137952956,
+      "F1": 0.7121013543031892,
+      "macro_F1": 0.8275589671663748,
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "confusion_matrix": [
+        [
+          468948,
+          924
+        ],
+        [
+          55750,
+          70090
+        ]
+      ],
+      "negative_support": 469872,
+      "positive_support": 125840,
+      "positive_prevalence": 0.21124301675977653,
+      "majority_baseline_accuracy": 0.7887569832402235,
+      "zero_division_policy": "undefined precision/recall/F1 set to 0",
+      "valid_two_class_evaluation": true
+    }
+  },
+  "monthly": {
+    "saved_artifact_diagnostic": {
+      "samples": 62958,
+      "positive_class": "Quantity > 0",
+      "train_classes": [
+        1
+      ],
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "F1": 1.0,
+      "macro_F1": 0.5,
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          62958
+        ]
+      ],
+      "negative_support": 0,
+      "positive_support": 62958,
+      "positive_prevalence": 1.0,
+      "majority_baseline_accuracy": 1.0,
+      "zero_division_policy": "undefined precision/recall/F1 set to 0",
+      "valid_two_class_evaluation": false
+    },
+    "corrected_calendar": {
+      "samples": 137472,
+      "positive_class": "Quantity > 0",
+      "train_classes": [
+        0,
+        1
+      ],
+      "accuracy": 0.6611819134078212,
+      "precision": 0.9971470195459512,
+      "recall": 0.2609199783982973,
+      "F1": 0.4136116426629066,
+      "macro_F1": 0.5876878132296488,
+      "confusion_matrix_labels": [
+        0,
+        1
+      ],
+      "confusion_matrix": [
+        [
+          74467,
+          47
+        ],
+        [
+          46531,
+          16427
+        ]
+      ],
+      "negative_support": 74514,
+      "positive_support": 62958,
+      "positive_prevalence": 0.4579696229050279,
+      "majority_baseline_accuracy": 0.542030377094972,
+      "zero_division_policy": "undefined precision/recall/F1 set to 0",
+      "valid_two_class_evaluation": true
+    }
+  }
+}
